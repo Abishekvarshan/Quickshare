@@ -23,6 +23,7 @@ export default defineConfig(({ mode }) => {
             name: 'QuickShare',
             short_name: 'QuickShare',
             description: 'QuickShare - Real-time Sync',
+            id: '/',
             start_url: '/',
             scope: '/',
             display: 'standalone',
@@ -30,17 +31,17 @@ export default defineConfig(({ mode }) => {
             theme_color: '#0ea5e9',
             icons: [
               {
-                src: 'pwa-192.png',
+                src: '/pwa-192.png',
                 sizes: '192x192',
                 type: 'image/png'
               },
               {
-                src: 'pwa-512.png',
+                src: '/pwa-512.png',
                 sizes: '512x512',
                 type: 'image/png'
               },
               {
-                src: 'pwa-512.png',
+                src: '/pwa-512.png',
                 sizes: '512x512',
                 type: 'image/png',
                 purpose: 'any maskable'

@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "icons": "node scripts/generate-pwa-icons.mjs",
+    "prebuild": "npm run icons",
     "build": "vite build",
     "preview": "vite preview"
   },

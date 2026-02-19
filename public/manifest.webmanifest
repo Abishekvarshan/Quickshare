@@ -2,6 +2,7 @@
   "name": "QuickShare",
   "short_name": "QuickShare",
   "description": "QuickShare - Real-time Sync",
+  "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
