@@ -1,0 +1,73 @@
+# ==============================
+# Logs
+# ==============================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==============================
+# Dependencies
+# ==============================
+node_modules/
+
+# ==============================
+# Build output
+# ==============================
+dist/
+dist-ssr/
+build/
+out/
+
+# ==============================
+# Tooling caches
+# ==============================
+.vite/
+.cache/
+.eslintcache
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# ==============================
+# Local env files (keep examples)
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Common local-only variants
+.env.local
+.env.*.local
+
+# If you keep non-env files with a .local suffix, remove this line.
+*.local
+
+# ==============================
+# Editor directories and files
+# ==============================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==============================
+# Visual Studio / MSBuild
+# ==============================
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

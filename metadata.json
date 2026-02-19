@@ -1,0 +1,7 @@
+{
+  "name": "QuickShare",
+  "description": "A lightweight, real-time link and file sharing board designed for instant transfers between mobile and desktop devices using Firebase and Cloudinary.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
